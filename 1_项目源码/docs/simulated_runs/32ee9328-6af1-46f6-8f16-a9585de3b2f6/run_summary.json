@@ -1,0 +1,27 @@
+{
+  "run_id": "32ee9328-6af1-46f6-8f16-a9585de3b2f6",
+  "status": "草稿：质检未达标，需补充真实材料后再生成",
+  "llm_calls": [
+    {
+      "stage": "optimizer_agent",
+      "mode": "local",
+      "reason": "用户未启用在线模式"
+    },
+    {
+      "stage": "coverletter_agent",
+      "mode": "local",
+      "reason": "用户未启用在线模式"
+    },
+    {
+      "stage": "optimizer_agent",
+      "mode": "local",
+      "reason": "用户未启用在线模式"
+    },
+    {
+      "stage": "coverletter_agent",
+      "mode": "local",
+      "reason": "用户未启用在线模式"
+    }
+  ],
+  "disclaimer": "隐私与使用声明：文件解析、关键词匹配、SQLite记录和产物导出均在本机完成。仅在你主动勾选使用DeepSeek并配置backend/.env后，去除常见联系方式的文本才会发送到DeepSeek官方文本API；自动脱敏无法识别全部身份信息，请先手工匿名化。简历和报告仅供修改参考，不保证录用；【建议补充】不是事实，核实或删除后才能投递。"
+}

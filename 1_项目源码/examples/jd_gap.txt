@@ -1,0 +1,2 @@
+模拟岗位：算法开发
+要求熟悉Python、Docker、Linux、PyTorch和机器学习，能够进行模型开发。

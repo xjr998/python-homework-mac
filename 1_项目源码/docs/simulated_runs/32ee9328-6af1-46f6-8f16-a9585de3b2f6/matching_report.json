@@ -1,0 +1,75 @@
+{
+  "matched": [
+    {
+      "keyword": "python",
+      "bullet_ids": [
+        "B001"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "模拟",
+      "bullet_ids": [],
+      "source_area": "其他原文段落"
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "机器学习",
+      "action": "无原文依据；仅列为学习/补证据建议，禁止当作已掌握写进简历"
+    },
+    {
+      "keyword": "pytorch",
+      "action": "无原文依据；仅列为学习/补证据建议，禁止当作已掌握写进简历"
+    },
+    {
+      "keyword": "linux",
+      "action": "无原文依据；仅列为学习/补证据建议，禁止当作已掌握写进简历"
+    },
+    {
+      "keyword": "docker",
+      "action": "无原文依据；仅列为学习/补证据建议，禁止当作已掌握写进简历"
+    },
+    {
+      "keyword": "算法",
+      "action": "无原文依据；仅列为学习/补证据建议，禁止当作已掌握写进简历"
+    },
+    {
+      "keyword": "开发",
+      "action": "无原文依据；仅列为学习/补证据建议，禁止当作已掌握写进简历"
+    },
+    {
+      "keyword": "模型",
+      "action": "无原文依据；仅列为学习/补证据建议，禁止当作已掌握写进简历"
+    }
+  ],
+  "transferable_experience": [
+    {
+      "source_id": "B001",
+      "evidence": "负责使用Python编写课程练习并参与小组讨论。",
+      "note": "供人工判断迁移性，不自动视为满足缺失技能"
+    }
+  ],
+  "jd": {
+    "text": "模拟岗位：算法开发\n要求熟悉Python、Docker、Linux、PyTorch和机器学习，能够进行模型开发。",
+    "hard_requirements": [
+      "模拟岗位：算法开发",
+      "要求熟悉Python、Docker、Linux、PyTorch和机器学习，能够进行模型开发。"
+    ],
+    "soft_requirements": [],
+    "responsibilities": [],
+    "keywords": [
+      "python",
+      "机器学习",
+      "pytorch",
+      "linux",
+      "docker",
+      "模拟",
+      "算法",
+      "开发",
+      "模型"
+    ],
+    "keyword_method": "固定技能同义词+英文技术词+jieba中文分词；从原始JD抽取，分母在改写前冻结"
+  },
+  "disclaimer": "隐私与使用声明：文件解析、关键词匹配、SQLite记录和产物导出均在本机完成。仅在你主动勾选使用DeepSeek并配置backend/.env后，去除常见联系方式的文本才会发送到DeepSeek官方文本API；自动脱敏无法识别全部身份信息，请先手工匿名化。简历和报告仅供修改参考，不保证录用；【建议补充】不是事实，核实或删除后才能投递。"
+}

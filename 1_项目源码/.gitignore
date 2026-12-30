@@ -1,0 +1,11 @@
+backend/.env
+data/
+outputs/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+runtime/ffmpeg/bin/
+runtime/ffmpeg/ffmpeg_payload.tar.xz
+runtime/python/lib/python3.12/site-packages/_jieba_cache/
+runtime/python/lib/python3.12/site-packages/jieba/lac_small/

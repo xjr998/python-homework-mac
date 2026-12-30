@@ -1,0 +1,5 @@
+Created simulated DOCX/PDF/JD samples.
+f4fa9a6e-d262-4036-a498-890a0de7f659 completed ATS= 1.0 density= 1.0 STAR= 1.0
+32ee9328-6af1-46f6-8f16-a9585de3b2f6 needs_input ATS= 0.2222222222222222 density= 0.0 STAR= 0.0
+/Users/xingjinrui/Library/Application Support/FeishuLpaiBot/work/feishu-bot/workspace/outputs/Q17_Mac_AppleSilicon/期末作业-Python程序设计实验-2026-人工智能-202623101277-李舒/1_项目源码/runtime/python/lib/python3.12/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources

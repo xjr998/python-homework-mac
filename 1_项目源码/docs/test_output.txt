@@ -1,0 +1,56 @@
+说明：开发机绝对路径替换为<项目源码>。
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+Created simulated DOCX/PDF/JD samples.
+test_agents_do_not_import_each_other (test_core.ArchitectureTests.test_agents_do_not_import_each_other) ... ok
+test_docx_sections_and_five_bullets (test_core.ParsingTests.test_docx_sections_and_five_bullets) ... ok
+test_docx_table_body_order (test_core.ParsingTests.test_docx_table_body_order) ... ok
+test_extreme_case_and_fullwidth (test_core.ParsingTests.test_extreme_case_and_fullwidth) ... ok
+test_invalid_and_disguised_uploads (test_core.ParsingTests.test_invalid_and_disguised_uploads) ... ok
+test_keywords_not_reduced_to_easy_matches (test_core.ParsingTests.test_keywords_not_reduced_to_easy_matches) ... <项目源码>/runtime/python/lib/python3.12/site-packages/jieba/__init__.py:44: SyntaxWarning: invalid escape sequence '\.'
+  re_han_default = re.compile("([\u4E00-\u9FD5a-zA-Z0-9+#&\._%\-]+)", re.U)
+<项目源码>/runtime/python/lib/python3.12/site-packages/jieba/__init__.py:46: SyntaxWarning: invalid escape sequence '\s'
+  re_skip_default = re.compile("(\r\n|\s)", re.U)
+<项目源码>/runtime/python/lib/python3.12/site-packages/jieba/finalseg/__init__.py:78: SyntaxWarning: invalid escape sequence '\.'
+  re_skip = re.compile("([a-zA-Z0-9]+(?:\.\d+)?%?)")
+<项目源码>/runtime/python/lib/python3.12/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+ok
+test_letter_length_short_long_keyword_sets (test_core.ParsingTests.test_letter_length_short_long_keyword_sets) ... ok
+test_pdf_really_extracts (test_core.ParsingTests.test_pdf_really_extracts) ... ok
+test_quantification_excludes_versions_and_dates (test_core.ParsingTests.test_quantification_excludes_versions_and_dates) ... ok
+test_redact_contacts (test_core.ParsingTests.test_redact_contacts) ... ok
+test_scan_pdf_and_encrypted_pdf_rejected (test_core.ParsingTests.test_scan_pdf_and_encrypted_pdf_rejected) ... ok
+test_substring_normalization_and_synonyms (test_core.ParsingTests.test_substring_normalization_and_synonyms) ... ok
+test_api_requires_sse_validates_duplicates_origin_and_path (test_core.PipelineTests.test_api_requires_sse_validates_duplicates_origin_and_path) ... Executing <Task pending name='Task-2' coro=<PipelineTests.test_api_requires_sse_validates_duplicates_origin_and_path() running at <项目源码>/tests/test_core.py:182> cb=[_run_until_complete_cb() at <项目源码>/runtime/python/lib/python3.12/asyncio/base_events.py:181] created at <项目源码>/runtime/python/lib/python3.12/asyncio/runners.py:100> took 1.223 seconds
+ok
+test_concurrent_run_ids_never_mix (test_core.PipelineTests.test_concurrent_run_ids_never_mix) ... Executing <Task finished name='Task-55' coro=<PipelineTests.asyncSetUp() done, defined at <项目源码>/tests/test_core.py:96> result=None created at <项目源码>/runtime/python/lib/python3.12/asyncio/runners.py:100> took 0.116 seconds
+Executing <Task pending name='Task-58' coro=<PipelineTests.pipeline() running at <项目源码>/tests/test_core.py:109> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at <项目源码>/runtime/python/lib/python3.12/asyncio/futures.py:389, Task.task_wakeup()] created at <项目源码>/runtime/python/lib/python3.12/asyncio/base_events.py:448> cb=[gather.<locals>._done_callback() at <项目源码>/runtime/python/lib/python3.12/asyncio/tasks.py:767] created at <项目源码>/runtime/python/lib/python3.12/asyncio/tasks.py:695> took 0.138 seconds
+ok
+test_full_offline_pipeline_real_files_and_report (test_core.PipelineTests.test_full_offline_pipeline_real_files_and_report) ... Executing <Task finished name='Task-62' coro=<PipelineTests.asyncSetUp() done, defined at <项目源码>/tests/test_core.py:96> result=None created at <项目源码>/runtime/python/lib/python3.12/asyncio/runners.py:100> took 0.117 seconds
+ok
+test_hallucinated_llm_spans_are_rejected (test_core.PipelineTests.test_hallucinated_llm_spans_are_rejected) ... ok
+test_invalid_input_failure_does_not_export (test_core.PipelineTests.test_invalid_input_failure_does_not_export) ... Executing <Task finished name='Task-72' coro=<PipelineTests.asyncSetUp() done, defined at <项目源码>/tests/test_core.py:96> result=None created at <项目源码>/runtime/python/lib/python3.12/asyncio/runners.py:100> took 0.104 seconds
+ok
+test_low_evidence_real_feedback_bounded_no_fake_skills (test_core.PipelineTests.test_low_evidence_real_feedback_bounded_no_fake_skills) ... Executing <Task finished name='Task-77' coro=<PipelineTests.asyncSetUp() done, defined at <项目源码>/tests/test_core.py:96> result=None created at <项目源码>/runtime/python/lib/python3.12/asyncio/runners.py:100> took 0.143 seconds
+Executing <Task pending name='Task-78' coro=<PipelineTests.test_low_evidence_real_feedback_bounded_no_fake_skills() running at <项目源码>/tests/test_core.py:134> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at <项目源码>/runtime/python/lib/python3.12/asyncio/futures.py:389, Task.task_wakeup()] created at <项目源码>/runtime/python/lib/python3.12/asyncio/base_events.py:448> cb=[_run_until_complete_cb() at <项目源码>/runtime/python/lib/python3.12/asyncio/base_events.py:181] created at <项目源码>/runtime/python/lib/python3.12/asyncio/runners.py:100> took 0.109 seconds
+ok
+test_network_failure_falls_back_without_secret_in_logs (test_core.PipelineTests.test_network_failure_falls_back_without_secret_in_logs) ... Executing <Task finished name='Task-83' coro=<PipelineTests.test_network_failure_falls_back_without_secret_in_logs() done, defined at <项目源码>/tests/test_core.py:169> result=None created at <项目源码>/runtime/python/lib/python3.12/asyncio/runners.py:100> took 0.185 seconds
+ok
+test_reviewer_catches_number_borrowing (test_core.PipelineTests.test_reviewer_catches_number_borrowing) ... ok
+test_health_has_distinct_mac_identity (test_mac_runtime.MacRuntimeTests.test_health_has_distinct_mac_identity) ... ok
+test_keyword_cache_uses_native_path (test_mac_runtime.MacRuntimeTests.test_keyword_cache_uses_native_path) ... ok
+test_modules_are_bundled_not_system (test_mac_runtime.MacRuntimeTests.test_modules_are_bundled_not_system) ... ok
+test_corrupted_part_is_rejected_and_temporary_cleaned (test_runtime_parts.RuntimePartsTests.test_corrupted_part_is_rejected_and_temporary_cleaned) ... ok
+test_reassemble_and_remove_temporary_archive (test_runtime_parts.RuntimePartsTests.test_reassemble_and_remove_temporary_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 5.807s
+
+OK

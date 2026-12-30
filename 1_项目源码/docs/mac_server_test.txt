@@ -1,0 +1,34 @@
+说明：仅将开发机绝对项目路径替换为<项目源码>，其余为实际测试输出。
+<项目源码>/runtime/python/lib/python3.12/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+ffmpeg version 6.0 Copyright (c) 2000-2023 the FFmpeg developers
+ffprobe version 6.0 Copyright (c) 2007-2023 the FFmpeg developers
+{
+  "python": "3.12.16",
+  "architecture": "arm64",
+  "modules": {
+    "fastapi": "runtime/python/lib/python3.12/site-packages/fastapi/__init__.py",
+    "uvicorn": "runtime/python/lib/python3.12/site-packages/uvicorn/__init__.py",
+    "multipart": "runtime/python/lib/python3.12/site-packages/multipart/__init__.py",
+    "pypdf": "runtime/python/lib/python3.12/site-packages/pypdf/__init__.py",
+    "docx": "runtime/python/lib/python3.12/site-packages/docx/__init__.py",
+    "jieba": "runtime/python/lib/python3.12/site-packages/jieba/__init__.py",
+    "httpx": "runtime/python/lib/python3.12/site-packages/httpx/__init__.py",
+    "sqlite3": "runtime/python/lib/python3.12/sqlite3/__init__.py",
+    "lxml.etree": "runtime/python/lib/python3.12/site-packages/lxml/etree.cpython-312-darwin.so",
+    "pydantic_core": "runtime/python/lib/python3.12/site-packages/pydantic_core/__init__.py"
+  }
+}
+Bundled Mac runtime ready. No network used.
+Q17 Mac Resume Studio: http://127.0.0.1:8766
+Keep Terminal open. Ctrl+C or stop.command stops this project.
+INFO:     Started server process [71264]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8766 (Press CTRL+C to quit)
+<项目源码>/runtime/python/lib/python3.12/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [71264]

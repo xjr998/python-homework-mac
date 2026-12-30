@@ -1,0 +1,74 @@
+[
+  {
+    "file": "runtime/python/python.exe",
+    "bytes": 104952,
+    "sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/python312.dll",
+    "bytes": 6945272,
+    "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/ffmpeg/bin/ffmpeg.exe",
+    "bytes": 110590976,
+    "sha256": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/ffmpeg/bin/ffprobe.exe",
+    "bytes": 110374912,
+    "sha256": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/lxml/objectify.cp312-win_amd64.pyd",
+    "bytes": 1776128,
+    "sha256": "ea8c352dee372ee047cd05779702d1039d188f64c22570bf81fd0f6b4c94f943",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/lxml/sax.cp312-win_amd64.pyd",
+    "bytes": 128512,
+    "sha256": "835f417190df266864fc9fc2264fe7f07a102a8c85a6a08f9fe90277c7dfa5ac",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/lxml/builder.cp312-win_amd64.pyd",
+    "bytes": 92672,
+    "sha256": "1abcf30cd5da0c69b1528e5bd940f573bb446e04ac780ec2ef21ebcb3f958110",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/lxml/_elementpath.cp312-win_amd64.pyd",
+    "bytes": 154624,
+    "sha256": "838a60c8e699b3a8b2b3ea78617a117df323926893622bd2a4725da2a26f585f",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/lxml/etree.cp312-win_amd64.pyd",
+    "bytes": 4106752,
+    "sha256": "f56767fbe4a7325a7675d460eabe76b47bda000ff5aecfbcf4fa1ca329bc59db",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/pydantic_core/_pydantic_core.cp312-win_amd64.pyd",
+    "bytes": 5785600,
+    "sha256": "4e5d4f530f6b453112b1d27186c94710c275d19cf765c1f212d9285d032ed2a4",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/lxml/html/_difflib.cp312-win_amd64.pyd",
+    "bytes": 385536,
+    "sha256": "a33d53a6bacb64adc106825143bda49cda89e907a6ff8f83658ece5f4caf0f40",
+    "machine": "AMD64"
+  },
+  {
+    "file": "runtime/python/Lib/site-packages/lxml/html/diff.cp312-win_amd64.pyd",
+    "bytes": 240640,
+    "sha256": "8aef6051a1a3051835786fda63980e1400a7934afe4cff3bae77803c5005a6aa",
+    "machine": "AMD64"
+  }
+]

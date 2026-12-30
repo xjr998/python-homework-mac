@@ -1,0 +1,129 @@
+{
+  "matched": [
+    {
+      "keyword": "python",
+      "bullet_ids": [
+        "B001",
+        "B003"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "sql",
+      "bullet_ids": [
+        "B002"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "excel",
+      "bullet_ids": [
+        "B004"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "数据分析",
+      "bullet_ids": [
+        "B001",
+        "B003"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "团队协作",
+      "bullet_ids": [
+        "B002"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "沟通",
+      "bullet_ids": [
+        "B004"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "pandas",
+      "bullet_ids": [
+        "B001",
+        "B005"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "数据清洗",
+      "bullet_ids": [
+        "B001"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "可视化",
+      "bullet_ids": [
+        "B004"
+      ],
+      "source_area": "经历/项目"
+    },
+    {
+      "keyword": "本科",
+      "bullet_ids": [],
+      "source_area": "其他原文段落"
+    },
+    {
+      "keyword": "模拟",
+      "bullet_ids": [
+        "B002",
+        "B005"
+      ],
+      "source_area": "经历/项目"
+    }
+  ],
+  "gaps": [],
+  "transferable_experience": [
+    {
+      "source_id": "B001",
+      "evidence": "针对课程数据分析项目；目标是整理重复数据；使用Python和pandas完成数据清洗；结果处理了2000条记录并交付分析表。",
+      "note": "供人工判断迁移性，不自动视为满足缺失技能"
+    },
+    {
+      "source_id": "B002",
+      "evidence": "针对模拟图书管理场景；任务是建立查询流程；使用SQL编写查询并参与团队协作；结果覆盖12项查询需求。",
+      "note": "供人工判断迁移性，不自动视为满足缺失技能"
+    },
+    {
+      "source_id": "B003",
+      "evidence": "针对课程实验记录场景；目标是比较算法耗时；使用Python完成测试和数据分析；结果使处理耗时降低20%。",
+      "note": "供人工判断迁移性，不自动视为满足缺失技能"
+    }
+  ],
+  "jd": {
+    "text": "模拟岗位：Python数据分析实习生\n岗位职责\n使用Python、SQL、pandas完成数据清洗、数据分析和可视化，参与团队协作。\n任职要求\n本科，熟悉Python、SQL、pandas、Excel，具备沟通能力。",
+    "hard_requirements": [
+      "模拟岗位：Python数据分析实习生",
+      "任职要求",
+      "本科，熟悉Python、SQL、pandas、Excel，具备沟通能力。"
+    ],
+    "soft_requirements": [],
+    "responsibilities": [
+      "岗位职责",
+      "使用Python、SQL、pandas完成数据清洗、数据分析和可视化，参与团队协作。"
+    ],
+    "keywords": [
+      "python",
+      "sql",
+      "excel",
+      "数据分析",
+      "团队协作",
+      "沟通",
+      "pandas",
+      "数据清洗",
+      "可视化",
+      "本科",
+      "模拟"
+    ],
+    "keyword_method": "固定技能同义词+英文技术词+jieba中文分词；从原始JD抽取，分母在改写前冻结"
+  },
+  "disclaimer": "隐私与使用声明：文件解析、关键词匹配、SQLite记录和产物导出均在本机完成。仅在你主动勾选使用DeepSeek并配置backend/.env后，去除常见联系方式的文本才会发送到DeepSeek官方文本API；自动脱敏无法识别全部身份信息，请先手工匿名化。简历和报告仅供修改参考，不保证录用；【建议补充】不是事实，核实或删除后才能投递。"
+}

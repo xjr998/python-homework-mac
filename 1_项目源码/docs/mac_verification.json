@@ -1,0 +1,144 @@
+{
+  "runtime": "ffmpeg version 6.0 Copyright (c) 2000-2023 the FFmpeg developers\nffprobe version 6.0 Copyright (c) 2007-2023 the FFmpeg developers\n{\n  \"python\": \"3.12.16\",\n  \"architecture\": \"arm64\",\n  \"modules\": {\n    \"fastapi\": \"runtime/python/lib/python3.12/site-packages/fastapi/__init__.py\",\n    \"uvicorn\": \"runtime/python/lib/python3.12/site-packages/uvicorn/__init__.py\",\n    \"multipart\": \"runtime/python/lib/python3.12/site-packages/multipart/__init__.py\",\n    \"pypdf\": \"runtime/python/lib/python3.12/site-packages/pypdf/__init__.py\",\n    \"docx\": \"runtime/python/lib/python3.12/site-packages/docx/__init__.py\",\n    \"jieba\": \"runtime/python/lib/python3.12/site-packages/jieba/__init__.py\",\n    \"httpx\": \"runtime/python/lib/python3.12/site-packages/httpx/__init__.py\",\n    \"sqlite3\": \"runtime/python/lib/python3.12/sqlite3/__init__.py\",\n    \"lxml.etree\": \"runtime/python/lib/python3.12/site-packages/lxml/etree.cpython-312-darwin.so\",\n    \"pydantic_core\": \"runtime/python/lib/python3.12/site-packages/pydantic_core/__init__.py\"\n  }\n}\nBundled Mac runtime ready. No network used.\n",
+  "clean_media_restore": true,
+  "relocated_runtime_unicode_spaces": true,
+  "media_codec": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 320,
+        "height": 240
+      }
+    ]
+  },
+  "health": {
+    "status": "ok",
+    "app": "q17-resume-mac"
+  },
+  "live_sse": {
+    "live_sse": true,
+    "replay": true,
+    "download": true,
+    "run_id": "5a2a3707-b600-40cf-b310-e65b3d8fd073",
+    "event_count": 17,
+    "agent_completed": 7,
+    "zip_bytes": 44489
+  },
+  "duplicate_launcher_reuses_same_instance": true,
+  "stop_token_mode": "0600",
+  "stop": "Q17 Mac server is stopping.\n",
+  "shutdown_cleans_token": true,
+  "platform": {
+    "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.12.16",
+    "machine": "arm64",
+    "scope": "本机Apple Silicon原生CLI验证；用户M1/Finder双击/异机尚待本人验证"
+  },
+  "runs": [
+    {
+      "run_id": "f4fa9a6e-d262-4036-a498-890a0de7f659",
+      "status": "completed",
+      "hit_count": 11,
+      "total_count": 11,
+      "ats_rate": 1.0,
+      "quantification": {
+        "count": 5,
+        "total": 5,
+        "density": 1.0,
+        "target": 0.6,
+        "passed": true
+      },
+      "star": {
+        "complete": 5,
+        "total": 5,
+        "rate": 1.0,
+        "rule": "S/T/A/R分别有原文证据才完整；建议补充占位不算；规则抽取可能需人工修正"
+      },
+      "letter_char_count": 334,
+      "unsupported_numbers": [],
+      "feedback": [
+        {
+          "iteration": 0,
+          "action": "accept",
+          "reason": "指标全部通过，无需回灌"
+        }
+      ]
+    },
+    {
+      "run_id": "32ee9328-6af1-46f6-8f16-a9585de3b2f6",
+      "status": "needs_input",
+      "hit_count": 2,
+      "total_count": 9,
+      "ats_rate": 0.2222222222222222,
+      "quantification": {
+        "count": 0,
+        "total": 1,
+        "density": 0.0,
+        "target": 0.6,
+        "passed": false
+      },
+      "star": {
+        "complete": 0,
+        "total": 1,
+        "rate": 0.0,
+        "rule": "S/T/A/R分别有原文证据才完整；建议补充占位不算；规则抽取可能需人工修正"
+      },
+      "letter_char_count": 332,
+      "unsupported_numbers": [],
+      "feedback": [
+        {
+          "iteration": 0,
+          "action": "rewrite",
+          "reasons": [
+            "ATS不足70%；优先展示已有证据；缺失技能不得补写为事实",
+            "量化密度不足60%；只能要求用户提供原始数字，不允许生成百分比"
+          ],
+          "missing_keywords": [
+            "机器学习",
+            "pytorch",
+            "linux",
+            "docker",
+            "算法",
+            "开发",
+            "模型"
+          ]
+        },
+        {
+          "iteration": 1,
+          "action": "stop_needs_input",
+          "reason": "已有证据无法继续提高指标；需用户补充材料，禁止补造技能与数字"
+        }
+      ]
+    },
+    {
+      "run_id": "5a2a3707-b600-40cf-b310-e65b3d8fd073",
+      "status": "completed",
+      "hit_count": 11,
+      "total_count": 11,
+      "ats_rate": 1.0,
+      "quantification": {
+        "count": 5,
+        "total": 5,
+        "density": 1.0,
+        "target": 0.6,
+        "passed": true
+      },
+      "star": {
+        "complete": 5,
+        "total": 5,
+        "rate": 1.0,
+        "rule": "S/T/A/R分别有原文证据才完整；建议补充占位不算；规则抽取可能需人工修正"
+      },
+      "letter_char_count": 334,
+      "unsupported_numbers": [],
+      "feedback": [
+        {
+          "iteration": 0,
+          "action": "accept",
+          "reason": "指标全部通过，无需回灌"
+        }
+      ]
+    }
+  ]
+}

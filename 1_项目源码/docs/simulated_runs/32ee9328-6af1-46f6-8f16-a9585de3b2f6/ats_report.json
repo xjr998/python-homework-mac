@@ -1,0 +1,155 @@
+{
+  "keyword_results": [
+    {
+      "keyword": "python",
+      "aliases": [
+        "python",
+        "python3"
+      ],
+      "hit": true,
+      "evidence": [
+        {
+          "alias": "python",
+          "normalized_start": 10
+        }
+      ]
+    },
+    {
+      "keyword": "机器学习",
+      "aliases": [
+        "机器学习",
+        "machine learning"
+      ],
+      "hit": false,
+      "evidence": []
+    },
+    {
+      "keyword": "pytorch",
+      "aliases": [
+        "pytorch"
+      ],
+      "hit": false,
+      "evidence": []
+    },
+    {
+      "keyword": "linux",
+      "aliases": [
+        "linux"
+      ],
+      "hit": false,
+      "evidence": []
+    },
+    {
+      "keyword": "docker",
+      "aliases": [
+        "docker"
+      ],
+      "hit": false,
+      "evidence": []
+    },
+    {
+      "keyword": "模拟",
+      "aliases": [
+        "模拟"
+      ],
+      "hit": true,
+      "evidence": [
+        {
+          "alias": "模拟",
+          "normalized_start": 0
+        }
+      ]
+    },
+    {
+      "keyword": "算法",
+      "aliases": [
+        "算法"
+      ],
+      "hit": false,
+      "evidence": []
+    },
+    {
+      "keyword": "开发",
+      "aliases": [
+        "开发"
+      ],
+      "hit": false,
+      "evidence": []
+    },
+    {
+      "keyword": "模型",
+      "aliases": [
+        "模型"
+      ],
+      "hit": false,
+      "evidence": []
+    }
+  ],
+  "hit_count": 2,
+  "total_count": 9,
+  "rate": 0.2222222222222222,
+  "target": 0.7,
+  "passed": false,
+  "evaluated_text": "模拟简历：证据不足\nPython\n负责使用Python编写课程练习并参与小组讨论。",
+  "normalization": "Unicode NFKC+casefold；同义词任一真实子串命中计一次；提示语/差距清单不计入",
+  "formula": "hit_count / total_count；分母为JD解析冻结的全部关键词；分母0时失败",
+  "review": {
+    "passed": false,
+    "feedback": [
+      "ATS不足70%；优先展示已有证据；缺失技能不得补写为事实",
+      "量化密度不足60%；只能要求用户提供原始数字，不允许生成百分比"
+    ],
+    "extreme_hits": [],
+    "unsupported_numbers": [],
+    "ungrounded_fragments": [],
+    "numeric_evidence": [
+      {
+        "source_id": "B001",
+        "source": "负责使用Python编写课程练习并参与小组讨论。",
+        "source_numbers": [],
+        "after_numbers": []
+      }
+    ],
+    "quantification": {
+      "count": 0,
+      "total": 1,
+      "density": 0.0,
+      "target": 0.6,
+      "passed": false
+    },
+    "star": {
+      "complete": 0,
+      "total": 1,
+      "rate": 0.0,
+      "rule": "S/T/A/R分别有原文证据才完整；建议补充占位不算；规则抽取可能需人工修正"
+    },
+    "letter_length_passed": true,
+    "scan_scope": "优化简历正文+最终求职信；原文对照保留用户原样并仅作证据"
+  },
+  "feedback_history": [
+    {
+      "iteration": 0,
+      "action": "rewrite",
+      "reasons": [
+        "ATS不足70%；优先展示已有证据；缺失技能不得补写为事实",
+        "量化密度不足60%；只能要求用户提供原始数字，不允许生成百分比"
+      ],
+      "missing_keywords": [
+        "机器学习",
+        "pytorch",
+        "linux",
+        "docker",
+        "算法",
+        "开发",
+        "模型"
+      ]
+    },
+    {
+      "iteration": 1,
+      "action": "stop_needs_input",
+      "reason": "已有证据无法继续提高指标；需用户补充材料，禁止补造技能与数字"
+    }
+  ],
+  "status": "草稿：质检未达标，需补充真实材料后再生成",
+  "disclaimer": "隐私与使用声明：文件解析、关键词匹配、SQLite记录和产物导出均在本机完成。仅在你主动勾选使用DeepSeek并配置backend/.env后，去除常见联系方式的文本才会发送到DeepSeek官方文本API；自动脱敏无法识别全部身份信息，请先手工匿名化。简历和报告仅供修改参考，不保证录用；【建议补充】不是事实，核实或删除后才能投递。"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "ats_input.txt",
+    "size": 95,
+    "sha256": "80e9aa5a6c006423640a16fff13046f9eb0547b68a8e10c7cbafd95b9eb2acac"
+  },
+  {
+    "name": "ats_report.json",
+    "size": 4040,
+    "sha256": "ae88f470a47e1677e9fd0c63870f6f5cc383a2f87f853a8a54c08d6f45e6e7a4"
+  },
+  {
+    "name": "before_after.json",
+    "size": 1398,
+    "sha256": "3896e200da871842d0437f34c177d7d1e8779a2c22128f84bc24e88de539b43a"
+  },
+  {
+    "name": "cover_letter.txt",
+    "size": 1494,
+    "sha256": "cebff8b715658077e8c903838cffbf3023feea1cb542c51c466eb9262f397187"
+  },
+  {
+    "name": "matching_report.json",
+    "size": 2642,
+    "sha256": "b26ba7aeec9c5db383658b5ad34f180a2dae948839ce7bb249c0dc67a6df08ff"
+  },
+  {
+    "name": "optimized_resume.docx",
+    "size": 37369,
+    "sha256": "c99979188f065bf0fd22c210873d4eaa20b549706ce5b6c72999c6a555773802"
+  },
+  {
+    "name": "optimized_resume.md",
+    "size": 966,
+    "sha256": "db49844ea28156af084764f4deb12bfe8ed862c9c2fd74ab14713c74dc7ee79b"
+  },
+  {
+    "name": "run_summary.json",
+    "size": 1069,
+    "sha256": "5ff567dee9655a3eb17cc47ef7aac9c0b658a7e18110234bc72ed822b0974396"
+  }
+]
