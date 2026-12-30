@@ -8,7 +8,7 @@
 上传文字PDF/DOCX和粘贴JD，七Agent串行完成解析、匹配、证据保留的STAR整理、300–400字求职信、真实ATS与复核回灌。输出Markdown/DOCX/TXT/JSON/ZIP。不会编造技能、将“负责”升级为“主导”或捏造百分比。缺少证据标【建议补充】并保留未达标结果。
 
 ## 部署方法
-适用Apple Silicon M1及后续ARM64 Mac，完整解压到可写位置。随包CPython3.12.16，第三方依赖在`runtime/python/lib/python3.12/site-packages/`；不使用系统Python、Homebrew、venv或Rosetta。原生扩展已实测导入，依赖精确版本见requirements-lock.txt，来源和许可证见runtime/licenses及runtime/ffmpeg。
+适用macOS 12及以上的Apple Silicon M1及后续ARM64 Mac，完整解压到可写位置。随包CPython3.12.16，第三方依赖在`runtime/python/lib/python3.12/site-packages/`；不使用系统Python、Homebrew、venv或Rosetta。原生扩展已实测导入，依赖精确版本见requirements-lock.txt，来源和许可证见runtime/licenses及runtime/ffmpeg。
 
 FFmpeg/FFprobe实际版本6.0（上游release标签b6.1.1），仅用于本人录屏转码。8个本地小块带逐块/整体SHA256，启动时离线恢复到runtime/ffmpeg/bin。不需要联网下载，预留1GB空间。启动校验缺依赖时会报错，不自动联网或修改系统。
 
@@ -44,3 +44,6 @@ Mac不能运行Windows的.exe或.pyd；运行时和lxml/pydantic_core已更换�
 25项unittest通过。真实HTTP收取17条业务事件、7次Agent完成、断线游标回放与ZIP下载通过；完整样例ATS11/11、量化5/5、STAR5/5；缺证据样例ATS2/9、量化0/1、一次回灌后needs_input。原生Python及扩展复制到中文空格临时路径测试成功，媒体资产从空目录恢复并执行，H264无声测试色块只用于编码检查，不是演示视频。证据见docs/mac_verification.json和test_output.txt。
 
 本次实际运行的是当前开发机Apple Silicon环境，不能声称用户本人M1或第二台Mac已经验证，也未操作Finder双击。真实在线API、至少3张本人截图、本人录屏、5个不同真实日期过程/对话、学院/指导教师/提交日期仍需本人补齐。文档保留真实状态，不伪造补全。设计报告.doc在上层，编辑版和在线文字版在docs/report。
+
+## 演示口述准备
+录屏时讲解Agent拆分可参照`1_项目源码/docs/Agent拆分口述稿.md`（从源码目录打开则为`docs/Agent拆分口述稿.md`）。包含主稿、追问解释、代码定位与真实录屏提示；用本人声音讲述，不代表视频已录完。时间点按9_说明在实际录制后填写。
